@@ -1,0 +1,82 @@
+{
+    "total_value": 3725.0,
+    "average_price": 338.6363636363636,
+    "most_expensive": {
+        "product_id": 1,
+        "name": "Laptop",
+        "price": 1200.0,
+        "category": "Electronics"
+    },
+    "groups": {
+        "Electronics": [
+            {
+                "product_id": 1,
+                "name": "Laptop",
+                "price": 1200.0,
+                "category": "Electronics"
+            },
+            {
+                "product_id": 2,
+                "name": "Phone",
+                "price": 500.0,
+                "category": "Electronics"
+            },
+            {
+                "product_id": 5,
+                "name": "Headphones",
+                "price": 80.0,
+                "category": "Electronics"
+            },
+            {
+                "product_id": 6,
+                "name": "Keyboard",
+                "price": 70.0,
+                "category": "Electronics"
+            },
+            {
+                "product_id": 7,
+                "name": "Monitor",
+                "price": 350.0,
+                "category": "Electronics"
+            },
+            {
+                "product_id": 9,
+                "name": "Mouse",
+                "price": 45.0,
+                "category": "Electronics"
+            }
+        ],
+        "Furniture": [
+            {
+                "product_id": 3,
+                "name": "Chair",
+                "price": 150.0,
+                "category": "Furniture"
+            },
+            {
+                "product_id": 4,
+                "name": "Table",
+                "price": 300.0,
+                "category": "Furniture"
+            },
+            {
+                "product_id": 8,
+                "name": "Sofa",
+                "price": 600.0,
+                "category": "Furniture"
+            },
+            {
+                "product_id": 10,
+                "name": "Desk",
+                "price": 250.0,
+                "category": "Furniture"
+            },
+            {
+                "product_id": 11,
+                "name": "Bookshelf",
+                "price": 180.0,
+                "category": "Furniture"
+            }
+        ]
+    }
+}

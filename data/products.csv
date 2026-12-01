@@ -1,0 +1,6 @@
+product_id,name,price,category
+1,Laptop,1200.0,Electronics
+2,Phone,500.0,Electronics
+3,Chair,150.0,Furniture
+4,Table,300.0,Furniture
+5,Headphones,80.0,Electronics

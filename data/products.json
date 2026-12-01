@@ -1,0 +1,20 @@
+[
+    {
+        "product_id": 6,
+        "name": "Keyboard",
+        "price": 70.0,
+        "category": "Electronics"
+    },
+    {
+        "product_id": 7,
+        "name": "Monitor",
+        "price": 350.0,
+        "category": "Electronics"
+    },
+    {
+        "product_id": 8,
+        "name": "Sofa",
+        "price": 600.0,
+        "category": "Furniture"
+    }
+]

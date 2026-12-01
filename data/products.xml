@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<products>
+    <product>
+        <product_id>9</product_id>
+        <name>Mouse</name>
+        <price>45.0</price>
+        <category>Electronics</category>
+    </product>
+    <product>
+        <product_id>10</product_id>
+        <name>Desk</name>
+        <price>250.0</price>
+        <category>Furniture</category>
+    </product>
+    <product>
+        <product_id>11</product_id>
+        <name>Bookshelf</name>
+        <price>180.0</price>
+        <category>Furniture</category>
+    </product>
+</products>

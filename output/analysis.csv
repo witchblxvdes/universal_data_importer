@@ -1,0 +1,15 @@
+section,value,product_id,name,price,category
+total_value,3725.0,,,,
+average_price,338.6363636363636,,,,
+most_expensive,,1,Laptop,1200.0,Electronics
+group,,1,Laptop,1200.0,Electronics
+group,,2,Phone,500.0,Electronics
+group,,5,Headphones,80.0,Electronics
+group,,6,Keyboard,70.0,Electronics
+group,,7,Monitor,350.0,Electronics
+group,,9,Mouse,45.0,Electronics
+group,,3,Chair,150.0,Furniture
+group,,4,Table,300.0,Furniture
+group,,8,Sofa,600.0,Furniture
+group,,10,Desk,250.0,Furniture
+group,,11,Bookshelf,180.0,Furniture
